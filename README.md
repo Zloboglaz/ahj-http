@@ -44,3 +44,7 @@ npm run build
 ```
 
 ## Ссылки
+
+GitHub Pages: https://zloboglaz.github.io/ahj-http/
+
+[![Build status](https://github.com/Zloboglaz/ahj-http/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/Zloboglaz/ahj-http/actions/workflows/deploy.yml)
